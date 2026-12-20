@@ -105,9 +105,12 @@
 
 - `HW1_Regression.ipynb` — исследовательский анализ, предобработка, обучение и сравнение моделей.
 - `model.pickle` — обученная модель Ridge, стандартизатор, One-Hot-кодировщик и параметры заполнения пропусков.
-- `requirements.txt` — зависимости проекта.
+- `requirements.txt` — зависимости для запуска веб-приложения.
 - `README.md` — описание проекта и результаты экспериментов.
 - `.gitignore` — исключения для Git.
+- `app.py`— интерактивное веб-приложение на Streamlit.
+- `cars_eda.csv` — обработанная тренировочная выборка для визуализации данных в приложении.
+- `requirements-notebook.txt` — зависимости для выполнения Jupyter Notebook.
 
 ## 11. Запуск проекта
 
@@ -164,7 +167,7 @@ pip install -r requirements-notebook.txt
 
 ### Ссылка на опубликованное приложение
 
-[Открыть приложение в Streamlit Community Cloud] (https://car-price-prediction-sjl7dovlkyazofzcz7tys9.streamlit.app/)
+[Открыть приложение в Streamlit Community Cloud](https://car-price-prediction-sjl7dovlkyazofzcz7tys9.streamlit.app/)
 
 ### Оценка удобства использования
 

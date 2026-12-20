@@ -164,7 +164,7 @@ pip install -r requirements-notebook.txt
 
 ### Ссылка на опубликованное приложение
 
-[Открыть приложение в Streamlit Community Cloud](ССЫЛКА_НА_ПРИЛОЖЕНИЕ)
+[Открыть приложение в Streamlit Community Cloud] (https://car-price-prediction-sjl7dovlkyazofzcz7tys9.streamlit.app/)
 
 ### Оценка удобства использования
 
